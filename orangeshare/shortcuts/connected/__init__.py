@@ -23,3 +23,12 @@ class Connected(Resource):
         notify(Config.get_config().config.get("DEVICES", args["id"], fallback="Unknown User") + " connected")
 
         return check_shortcut_version()
+
+
+class CheckConnection(Resource):
+    """
+    Called from the Connection Manager to manually check the connection
+    """
+
+    def get(self):
+        return check_shortcut_version()
