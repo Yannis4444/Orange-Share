@@ -1,3 +1,5 @@
+
+
 <p align="center">
     <img alt="Orange Share" src="images/banner.png" title="Orange Share" width="600"/>
 </p>
@@ -158,6 +160,7 @@ It will open a window on the computer where either a file or the current clipboa
 ## 🛠️ Run Options
 
 If you are running Orange Share from the command line you can use the following parameters.
+From a local checkout, `python main.py` can also be used to start the server.
 
 Argument | Description
 ---------|------------
